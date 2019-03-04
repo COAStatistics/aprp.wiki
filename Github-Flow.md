@@ -66,5 +66,5 @@ $ git rebase --continue
 $ git push origin feature-branch
 ```
 #### 參考
-The Github Workflow
-git flow 實戰經驗談 part1 - 別再讓 gitflow 拖累團隊的開發速度
+* [The Github Workflow](https://www.youtube.com/watch?v=8UguQzmswC4)
+* [git flow 實戰經驗談 part1 - 別再讓 gitflow 拖累團隊的開發速度](https://blog.hellojcc.tw/2017/12/14/the-flaw-of-git-flow/)
